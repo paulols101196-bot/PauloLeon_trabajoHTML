@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Configuración básica del documento -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presupuesto</title>
+    <!-- Hoja de estilos CSS -->
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+    <!-- Cabecera y menú de navegación -->
+    <header>
+        <nav class="menu">
+            <div class="logo">Mi Empresa</div>
+            <ul>
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="./productos.html">Productos</a></li>
+                <li><a href="presupuesto.html" class="activo">Presupuesto</a></li>
+                <li><a href="./contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <h1>Solicita tu presupuesto</h1>
+
+        <!-- Formulario de contacto y solicitud de información -->
+        <form class="formulario">
+            <!-- Campo para el nombre del usuario -->
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required>
+            
+            <!-- Campo para el correo electrónico -->
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <!-- Campo para el teléfono -->
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}" required>
+
+            <!-- Campo de texto multilínea para solicitar información -->
+            <label for="info">Solicite más información</label>
+            <textarea id="info" name="info" rows="5" required></textarea>
+
+            <!-- Aceptación de la política de privacidad -->
+            <label class="checkbox">
+                <input type="checkbox" required>
+                Acepto la Política de privacidad
+            </label>
+
+            <!-- Botón de envío del formulario -->
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <!-- Redes sociales -->
+        <div class="redes">
+            <a href="https://www.facebook.com" target="_blank"><img src="../images/facebook-logo.png" alt="Facebook"></a>
+            <a href="https://www.instagram.com" target="_blank"><img src="../images/instagram-logo.png" alt="Instagram"></a>
+            <a href="https://www.x.com" target="_blank"><img src="../images/x-logo.png" alt="X"></a>
+        </div>
+
+        <!-- Dirección de la empresa -->
+        <p>Dirección: Calle San Anton 12, Santander</p>
+        <!-- Dirección de la empresa -->
+        <p><a href="#">Aviso legal</a></p>
+    </footer>
+</body>
+</html>
